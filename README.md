@@ -86,17 +86,6 @@ Annual unit totals do not decline every year: the supplied series increases from
 
 **The facility and unit measures have different scopes.** Direct-emitter totals are greenhouse gases in metric tons of CO₂ equivalent. Unit totals are non-biogenic CO₂ from the supplied combustion-unit data. These are separate measures and must not be added together.
 
-**The revised version changes several calculations from the course submission:**
-
-- Reads the supplied workbooks directly instead of requiring three missing CSV exports.
-- Uses observed 2021 direct-emission values; missing 2021 values remain missing rather than borrowing from older years.
-- Counts facilities with an observed 2021 value, rather than counting every facility ever present in the workbook.
-- Assigns each unit-year one fuel-group label. Units reporting several general fuel types form a separate group, preserving the unit emissions total.
-- Uses 2021 fuel/unit summaries for comparison with 2021 population. Historical unit totals are calculated separately.
-- Computes electricity-rate means from bundled-service utility records without weighting utilities by repeated ZIP listings.
-- Retains every state and DC using validated left joins; missing data remain visible.
-
-The original report describes the original calculations. Its figures and conclusions are preserved as coursework and are **not an exact description of the revised outputs**. In particular, the fuel rankings, facility averages, and claim that renewable fuel use is confined to three facilities should not be treated as validated findings. Fuel-type CO₂ shares cannot be recovered by copying a multi-fuel unit's entire emissions to each fuel.
 
 ## Limitations
 
@@ -119,6 +108,4 @@ The course report identifies the following sources. The supplied snapshots are i
 
 The electricity-rate catalog identifies NREL as the compiler and lists a [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). Source data remain subject to their providers' terms and attribution. No separate license for the project's code or report is assigned by this repository.
 
-## Project history
 
-The original script and report were created for EM 624. The main analysis was subsequently revised for reproducibility, clearer measurement definitions, and safer aggregation. The original submission remains available alongside the revised version for comparison.
