@@ -1,0 +1,5 @@
+684883133405a88edbd43156382ccd7771fe1d6608b7ea1b992cb28bb6d31c83  2021 US Census Data.csv
+3f3fd2b4836d99bab9cc19cb6248c40db3941f4ab165ad8cb7ae1962a1a87f1d  Carbon emisions for various fuel types.xlsx
+6aabc4ba3879003fae4e1088766f20842926781ad42315ea3dd52d2d5b073693  US Electric Company Rates IOU 2020.csv
+d85d0a4515b118db074f3f902a5f53a2c5e5540753808c10d78730aecf845231  US Electric Company Rates non-IOU 2020.csv
+b5bca1b5ea535b41f8e93b64385693e10214a1eac21dcc1ccd53ba4c8e7d764a  ghgp_data_by_year.xlsx

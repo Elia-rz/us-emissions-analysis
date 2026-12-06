@@ -1,0 +1,44 @@
+Unit_Type,unit_co2_mt,reporting_units,reporting_facilities,mean_co2_per_reporting_unit_mt
+"BFB (Boiler, bubbling fluidized bed)",562494.98,16,16,35155.93625
+C (Calciner),1460324.2,27,11,54086.08148148148
+"CCCT (CC (Turbine, combined cycle))",19987230.11,179,100,111660.50340782122
+CF (Cyclone Furnace),170872.0,3,2,56957.333333333336
+"CFB (Boiler, circulating fluidized bed)",11410323.19,38,27,300271.6628947368
+CH (Comfort heater),151465.5,943,336,160.62089077412514
+COB (By-product recovery coke oven battery combustion stacks (§98.172)),365926.9,4,2,91481.725
+"CatH (Heater,  catalytic)",12831.4,1,1,12831.4
+Chemical Recovery Combustion Unit,112824.70000000001,7,7,16117.814285714287
+Chemical Recovery Furnace,2071061.5,139,96,14899.723021582733
+Electricity Generator,1531427794.79,3187,1084,480523.3118261688
+F (Furnace),15336881.8069244,496,157,30921.132675250807
+FLR (Flare),30721.899999999998,56,39,548.6053571428571
+FeFL (Subpart Q - ladle reheater),1770.0,1,1,1770.0
+"HMH (Heater, heat medium for heat exchange)",708230.6,69,35,10264.211594202898
+HPPU (hydrogen production process units),530269.1,2,2,265134.55
+"HWH (Heater, hot water)",128659.29999999999,147,97,875.2333333333332
+"ICI (Incinerator, commercial and industrial)",571294.8,98,51,5829.538775510205
+IGCC (Integrated gasification combined cycle),923070.8,4,2,230767.7
+"II (Incinerator, institutional)",52568.88,11,8,4778.989090909091
+K (Kiln),5640855.64,112,59,50364.782499999994
+MWC (Municipal waste combustor),7251200.4,114,42,63607.02105263158
+"NGLH (Heater, natural gas line)",296709.1,610,172,486.4083606557377
+O (Oven),175742.8,23,13,7640.9913043478255
+"OB (Boiler, other)",58050454.65918284,1803,903,32196.59160243086
+OCS (Other combustion source),328781828.43301654,6864,4186,47899.45052928563
+"OFB (Fluidized bed, other)",50201.0,3,3,16733.666666666668
+"PCO (Pulverized coal, other)",369036.0,5,5,73807.2
+"PCT (Pulverized coal, tangentially-fired)",4670272.5,15,12,311351.5
+"PCWD (Pulverized coal, wall-fired, dry bottom)",3754130.4000000004,28,19,134076.08571428573
+"PCWW (Pulverized coal, wall-fired, wet bottom)",28090.5,2,2,14045.25
+PD (Product or intermediate product dryer),639580.8,86,47,7436.986046511628
+"PFB (Boiler, pressurized fluidized bed)",95806.90000000001,7,4,13686.7
+PRH (Process Heater),32811355.2752548,1279,301,25653.913428658954
+Pulp Mill Lime Kiln,3621795.1999999997,120,93,30181.626666666663
+Q (Other Subpart Q combustion sources not otherwise listed.),49961.5,5,4,9992.3
+RCO (Regenerative catalytic oxidizer),8306.9,2,2,4153.45
+RICE (Reciprocating internal combustion engine),3121899.9,1351,427,2310.8067357512955
+RTO (Regenerative thermal oxidizer),111352.8,31,24,3592.025806451613
+S (Stoker Boiler),7625474.13,143,99,53324.99391608391
+"SCCT (CT (Turbine, simple cycle combustion))",29603343.0510146,881,324,33601.97849150352
+"TODF (Thermal oxidizer, direct fired, no heat recovery)",821109.5,178,96,4612.974719101124
+,2265687.4,157,103,14431.129936305731
